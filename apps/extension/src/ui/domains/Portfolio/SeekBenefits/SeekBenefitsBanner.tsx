@@ -34,7 +34,7 @@ export const SeekBenefitsBanner: FC<{ variant: "small" | "large"; className?: st
           variant === "small" && "h-[6rem]",
         )}
       >
-        <div className="absolute inset-0 rounded-sm bg-gradient-to-l from-[#606060] to-[#5A6825]" />
+        <div className="absolute inset-0 rounded-sm bg-gradient-to-l from-[#606060]/60 to-[#5A6825]" />
         <div className="from-black-secondary relative size-full overflow-hidden rounded-sm bg-gradient-to-b from-30% to-[#3F3F0C]/50 to-[200%]">
           <div
             className={cn(
